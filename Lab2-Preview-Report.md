@@ -14,7 +14,7 @@ Boot Loader即是在系統電源打開後最早執行的一小段程式，然而
 
 * **Questions about the topic or our lab**  
     Q: 選擇U-Boot作為這次實驗的理由有哪一些呢?  
-    A:  
+    A:(根據網路資料所得結論)  
     1. 開放源碼  
     2. 支持多種嵌入式操作系統內核  
     3. 支持多個處理器系列  
