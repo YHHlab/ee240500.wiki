@@ -39,9 +39,9 @@ Boot Loader即是在系統電源打開後最早執行的一小段程式，然而
     變動檔案是指不需透過系統管理員的更改，而可自動變更內容的檔案，例如資料庫檔案，而固定檔案則是指內容不會自動變更的檔案，例如一般的文件或是二進位檔。
 
 * **Related parts of our lab**  
-在本次實驗中，kernel and rootfs的 file system 是一起安裝到 SD 卡上後，以利U-boot的執行
+在本次實驗中，kernel以及rootfs的file system是一起安裝到SD卡上後，以利U-boot的執行。
 
 * **Questions about the topic or our lab**  
-在file system的存取機制是如何存取的呢?
+在file system之下的存取機制是如何存取的呢?
 存入哪些區塊的依據為何?
 在重複讀寫之下，file system是要怎麼去維護呢?
