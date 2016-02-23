@@ -2,6 +2,7 @@
 
 ### Topics  
 * Introduce U-BOOT
+* Introduce file system
 
 ### Introduce U-BOOT  
 * **Introduction**  
@@ -26,3 +27,21 @@ Boot Loader即是在系統電源打開後最早執行的一小段程式，然而
     1. 初始化硬體，特別是記憶體控制器  
     2. 提供啟動時的參數給作業系統  
     3. 啟動作業系統  
+
+### Introduce file system  
+* **Introduction**  
+作業系統中的檔案系統(File System)可說是最基本的架構，因為程式之間相互溝通的方法，都是與檔案儲存的類型息息相關。而整個檔案系統可以簡單的分為二種類型:  
+
+    1. 共用與非共用檔案  
+    共用檔案是指允許其他主機存取的檔案，而非共用檔案則只供本機使用。  
+
+    2. 變動與固定檔案  
+    變動檔案是指不需透過系統管理員的更改，而可自動變更內容的檔案，例如資料庫檔案，而固定檔案則是指內容不會自動變更的檔案，例如一般的文件或是二進位檔。
+
+* **Related parts of our lab**  
+在本次實驗中，kernel and rootfs的 file system 是一起安裝到 SD 卡上後，以利U-boot的執行
+
+* **Questions about the topic or our lab**  
+在file system的存取機制是如何存取的呢?
+存入哪些區塊的依據為何?
+在重複讀寫之下，file system是要怎麼去維護呢?
