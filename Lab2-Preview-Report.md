@@ -10,7 +10,8 @@
 全名為"Universal Boot Loader"，U-Boot開發的方式非常接近Linux，甚至有部分的程式亦直接取自Linux原始程式，事實上，U-Boot不僅僅支持嵌入式Linux系統的引導，也支持其他嵌入式系統，這是U-Boot中Universal的一層含義。
 
 * **Related parts of our lab**  
-Boot Loader即是在系統電源打開後最早執行的一小段程式，然而，在嵌入式系統中的Boot Loader則較為複雜，因為大部分的平台中並沒有BIOS來處理系統初始化的動作，且微處理器、記憶體控制器與其它的特定的硬體，其初始化的方式亦隨著CPU或平台的不同而不同，因此不希望將初始化交給作業系統，而是由Boot Loader來執行。
+Boot Loader即是在系統電源打開後最早執行的一小段程式，然而，在嵌入式系統中的Boot Loader則較為複雜，因為大部分的平台中並沒有BIOS來處理系統初始化的動作，且微處理器、記憶體控制器與其它的特定的硬體，其初始化的方式亦隨著CPU或平台的不同而不同，因此不希望將初始化交給作業系統，而是由Boot Loader來執行。  
+而這次的實驗會用到的板子為Nitrogen6X，將在這塊板子上學會U-boot的實作。
 
 * **Questions about the topic or our lab**  
     Q: 選擇U-Boot作為這次實驗的理由有哪一些呢?  
