@@ -42,6 +42,6 @@ Boot Loader即是在系統電源打開後最早執行的一小段程式，然而
 在本次實驗中，kernel以及rootfs的file system是一起安裝到SD卡上後，以利U-boot的執行。
 
 * **Questions about the topic or our lab**  
-在file system之下的存取機制是如何存取的呢?
-存入哪些區塊的依據為何?
-在重複讀寫之下，file system是要怎麼去維護呢?
+在file system之下的存取機制是如何存取的呢?  
+存入哪些區塊的依據為何?  
+在重複讀寫之下，file system是要怎麼去維護呢?  
