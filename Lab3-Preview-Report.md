@@ -16,7 +16,7 @@ Cross compiler顧名思義就是在某個系統平台下可以產生另一個系
 
 ### CMake  
 * **Introduction**  
-
+CMake指令，可以讓我們更容易把程式建構於不同的平台，重要的是，它可以讓我選擇要產生的檔案。
 
 * **Related parts of our lab**  
 
