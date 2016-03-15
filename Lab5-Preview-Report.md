@@ -19,10 +19,10 @@
 
 ### Web framework like ruby on rails, django, etc.  
 * **Introduction**  
-  
+Web框架，是一種電腦軟體框架，用來支援動態網站、網路應用程式及網路服務的開發。這種框架有助於減輕網頁開發時共通性活動的工作負荷，例如許多框架提供資料庫存取介面、標準樣板，可增加程式碼的可再用性，在嵌入式系統中，可以讓連接的各裝置本身，達到更好的串聯，使得資料更方便做交換。  
+
 
 * **Related parts of our lab**  
 
 
 * **Questions about the topic or our lab**  
-
