@@ -1,10 +1,10 @@
 # Lab7 Preview Report 
 
 ### Topics  
-* Will update  
-* Will update  
+* Source code debugger  
+* System emulator (e.g., QEMU)  
 
-### Will update  
+### Source code debugger  
 * **Introduction**  
 Will update　　
 
@@ -14,7 +14,7 @@ Will update　　
 * **Questions about the topic or our lab**  
 Will update
 
-### Will update  
+### System emulator (e.g., QEMU)  
 * **Introduction**  
 Will update
 
