@@ -22,7 +22,7 @@ dedugger和compiler的差別有哪些?
 例如QEMU，具有如高速度及跨平台的特性。經由kqemu或qemu-kvm這個加速器，QEMU甚至能模擬至接近真實電腦的速度。
 
 * **Related parts of our lab**  
-因為編寫程式上的需求，使用System emulator可以幫助我們模擬許多環境下的開發，省去了許多不相容的困擾，同時也可以在迅速切換在不同的環境下的開發模式，使得在開發嵌入式的過程中會變得更容易。  
+因為編寫程式上的需求，使用System emulator可以幫助我們模擬許多環境下的開發，省去了許多不相容的困擾，同時也可以在迅速切換在不同的環境下的開發模式，使得在開發嵌入式系統的過程中會變得更容易，在除錯、預先測試上有很大的幫助。  
 
 * **Questions about the topic or our lab**  
 除了QEMU之外，還有哪一些System emulator呢?  
