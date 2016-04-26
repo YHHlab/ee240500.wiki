@@ -5,7 +5,7 @@
 * GPIO and I2C  
 
 ### Linux device driver  
-* **Introduction**
+* **Introduction**  
 在 Linux 中，所有的設備都是一個檔案，每個檔案都有自己特殊的編號和型態，我們可以在 /dev 中找到目前系統所有的 device ，這些 device 不一定是實際存在的硬體，也有可能是以虛擬的方式掛載上去的。  
 一般來說，Linux device driver 可分成 3 種類型：  
 character device driver:  
