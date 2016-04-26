@@ -26,8 +26,7 @@ GPIO，通用型之輸入輸出（General Purpose I/O）的簡稱，其接腳可
 I²C（Inter-Integrated Circuit）字面上的意思是積體電路之間，它其實是I²C Bus簡稱，所以中文應該為積體電路匯流排，它是一種串列通訊匯流排，使用內送流量備援容錯機制從架構，使主機板、嵌入式系統或手機用以連接低速週邊裝置而發展。  
 
 * **Related parts of our lab**  
-
-在Linux中，I²C已經列入了核心模組的支援了，更進一步的說明可以參考核心相關的檔案及位於/usr/include/linux/i2c.h 的這個標頭檔。OpenBSD則在最近的更新中加入了I²C的架構（framework）以支援一些常見的主控端控制器及感應器。
+在嵌入式系統中，傳感器與元件都有許多的接腳可以使用，所以這類的PIN腳十分重要，例如，在Linux中，I²C已經列入了核心模組的支援了，更進一步的說明可以參考核心相關的檔案及位於/usr/include/linux/i2c.h 的這個標頭檔。OpenBSD則在最近的更新中加入了I²C的架構（framework）以支援一些常見的主控端控制器及傳感器。
 
 * **Questions about the topic or our lab**  
-Will update
+這些PIN角在物理上有沒有一些設計上的原則呢?  
