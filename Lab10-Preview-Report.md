@@ -16,7 +16,7 @@
 
 ### Compass sensors  
 * **Introduction**  
-在嵌入式系統中，sensors的操作是很重要的，所以我們要怎麼控制sensors，在電路上、程式控制上，都是很重要的部分，藉由控制端，再透過已經提供的源碼，讓控制端去控制sensors，而sensors每一種都有其不同I/O，不同的功能，然而在Compass sensor中，就像是三軸加速計一樣，可以去了解XYZ軸中的數據，而數據會有那些則是以使用的哪種Compass sensor而訂。
+在嵌入式系統中，sensors的操作是很重要的，所以我們要怎麼控制sensors，在電路上、程式控制上，都是很重要的部分，藉由控制端，再透過已經提供的源碼，讓控制端去控制sensors，而sensors每一種都有其不同I/O，不同的功能，然而在Compass sensor中，就像是三軸加速計一樣，可以去了解XYZ軸中的數據，而數據會有哪些則是以使用的哪種Compass sensor而訂。
 
 * **Related parts of our lab**  
 由於這一次的project需要控制車子，所以需要讓車子能夠懂得方向，進而行走很重要的，所以會需要用到Compass sensors的幫助。
