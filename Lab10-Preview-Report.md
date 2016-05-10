@@ -1,10 +1,10 @@
 # Lab10 Preview Report 
 
 ### Topics  
-* Will update  
-* Will update  
+* Motor controls with microcontrollers  
+* Compass sensors  
 
-### Will update  
+### Motor controls with microcontrollers  
 * **Introduction**  
 Will update　　
 
@@ -14,7 +14,7 @@ Will update　　
 * **Questions about the topic or our lab**  
 Will update
 
-### Will update  
+### Compass sensors  
 * **Introduction**  
 Will update
 
