@@ -1,10 +1,10 @@
 # Lab11 Preview Report 
 
 ### Topics  
-* Will update  
-* Will update  
+* Short range and low power wireless protocols (e.g., zigbee)  
+* AT commands  
 
-### Will update  
+### Short range and low power wireless protocols (e.g., zigbee)  
 * **Introduction**  
 Will update　　
 
@@ -14,7 +14,7 @@ Will update　　
 * **Questions about the topic or our lab**  
 Will update
 
-### Will update  
+### AT commands  
 * **Introduction**  
 Will update
 
