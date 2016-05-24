@@ -1,10 +1,10 @@
 # Lab12 Preview Report 
 
 ### Topics  
-* Will update  
-* Will update  
+* OpenCV or image processing libraries  
+* QT or GUI framework  
 
-### Will update  
+### OpenCV or image processing libraries  
 * **Introduction**  
 Will update　　
 
@@ -14,7 +14,7 @@ Will update　　
 * **Questions about the topic or our lab**  
 Will update
 
-### Will update  
+### QT or GUI framework  
 * **Introduction**  
 Will update
 
