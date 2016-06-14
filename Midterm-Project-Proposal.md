@@ -14,3 +14,9 @@ Nitrogen6X當作server收集sensor的資料，來判斷是否有天災發生(主
 * **Schematic or flow diagram of my system**  
 accelerometer收訊號　→　Nitrogen6X　→　網頁(javascript or CSS)  
 → 判斷 → 發出結果
+
+* **Schematic or flow diagram of my system**  
+
+* **Code** 
+
+[CODE](https://drive.google.com/file/d/0BxjOic4hNFdObTl1QV96eW5iQ0U/view?usp=sharing)
