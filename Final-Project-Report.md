@@ -19,7 +19,7 @@
 建立地圖[map](https://drive.google.com/file/d/0BxjOic4hNFdOdFh0alQzRktINFE/view?usp=sharing)  
 運用[Dijkstra's algorithm](https://zh.wikipedia.org/wiki/%E6%88%B4%E5%85%8B%E6%96%AF%E7%89%B9%E6%8B%89%E7%AE%97%E6%B3%95)求出每個地點的最短距離。  
 第二部分：  
-運用貪婪演算法，先找每個地點的鄰近地點，其鄰近地點的最短距離最小者，即為最短路徑選擇。  
+運用貪婪演算法，先找每個地點的鄰近地點，其鄰近地點到目的地的最短距離最小者，即為最短路徑選擇。  
 [地點移動範例](https://drive.google.com/open?id=0BxjOic4hNFdOakxheC1GQkdLT0E)  
 第三部分:  
 利用地點相對距離，與現在的車子面向，得知行走路徑轉向等等，用以控制servo。  
